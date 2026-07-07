@@ -1,0 +1,40 @@
+FOTOS DE LA LANDING — FEYZANT HABANA
+=====================================
+
+** YA HAY FOTOS DE STOCK (Unsplash, uso libre) puestas como provisionales. **
+Para usar las fotos REALES de Feyzant: simplemente reemplaza cada archivo por el
+tuyo, respetando el MISMO nombre. Guardas y refrescas el navegador; listo.
+
+Copia aquí (en esta misma carpeta: public/images/) los archivos con EXACTAMENTE
+estos nombres. En cuanto el archivo exista, la foto aparece sola en el sitio.
+Si un archivo no está, esa sección se muestra con su diseño de respaldo (sin
+imágenes rotas).
+
+ARCHIVOS QUE EL SITIO ESTÁ ESPERANDO
+------------------------------------
+
+1) hero.jpg
+   → Portada (arriba, lado derecho). Foto vertical de una modelo / rostro cuidado.
+   → Recomendado: vertical, mínimo 900 x 1100 px. Sin texto encima.
+
+2) body-scrub.jpg
+   → Producto en "De nuestra tierra a tu piel" (el pomo rojo Guava & Avocado).
+   → Si tienes el producto recortado con fondo transparente, usa un PNG y avísame
+     para cambiar la referencia; queda aún mejor sobre la tarjeta vino.
+
+3) prod-limpieza.jpg      → tarjeta "Limpieza & Tónicos"
+4) prod-serums.jpg        → tarjeta "Tratamientos & Serums"
+5) prod-corporal.jpg      → tarjeta "Corporal & Cabello" (lociones MB Dermik)
+6) prod-suplementos.jpg   → tarjeta "Desde adentro" (Magnesium, Vitamin B12...)
+   → Recomendado: horizontales, ~800 x 600 px. Fotos limpias de producto.
+
+7) isis.jpg    → retrato de la embajadora Isis
+8) yilian.jpg  → retrato de Yilian
+   → Recomendado: cuadradas (misma alto y ancho), mínimo 400 x 400 px. Se
+     recortan en círculo automáticamente.
+
+CONSEJOS
+--------
+- Respeta MAYÚSCULAS/minúsculas y la extensión (.jpg / .png) del nombre.
+- Comprime las fotos antes de subirlas (ideal < 400 KB c/u) para que cargue rápido.
+- No hace falta reiniciar el servidor: guarda el archivo y refresca el navegador.
